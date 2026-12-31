@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>川合 伸明 | Video Editor</title>
+<meta name="description" content="動画編集者 川合伸明のポートフォリオ。横型動画・ショート動画の編集とサムネイル制作。">
+<meta property="og:title" content="川合 伸明 | Video Editor">
+<meta property="og:description" content="横型動画・ショート動画の編集とサムネイル制作。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0b0c'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23d7ff3f'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b0b0c;--card:#141416;--line:#26262a;--text:#f2f2f0;--sub:#9a9a9f;--accent:#d7ff3f}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Inter","Helvetica Neue","Noto Sans JP","Yu Gothic UI","Hiragino Sans",sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,12,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:700;letter-spacing:.12em;font-size:14px}
+nav{display:flex;gap:28px;font-size:12px;letter-spacing:.18em;color:var(--sub)}
+nav a:hover{color:var(--accent)}
+.hero{padding-top:80px;padding-bottom:80px}
+.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.35em}
+h1{font-size:clamp(34px,4.2vw,52px);line-height:1.3;letter-spacing:.04em;margin:20px 0 28px;font-weight:700}
+h1 span{display:block;font-size:14px;font-weight:400;letter-spacing:.3em;color:var(--sub);margin-top:6px}
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}
+.photo{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px;display:block}
+.lead{max-width:34em;color:var(--sub)}
+.btns{display:flex;gap:12px;margin-top:40px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);padding:12px 28px;font-size:13px;letter-spacing:.1em;border-radius:99px;transition:.2s}
+.btn:hover{border-color:var(--text)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#0b0b0c;font-weight:700}
+section{padding:96px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(32px,5vw,56px);letter-spacing:-.02em;line-height:1.1;margin-bottom:40px}
+.tabs{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid var(--line);color:var(--sub);padding:8px 22px;border-radius:99px;cursor:pointer;font:inherit;font-size:13px}
+.tabs button[aria-pressed=true]{background:var(--text);border-color:var(--text);color:#0b0b0c}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:32px 20px}
+.grid.short{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+[hidden]{display:none!important}
+.short .item button.insta{aspect-ratio:9/16;background:#000}
+.insta iframe{position:absolute;top:0;left:0;width:400px;height:900px;border:0;transform-origin:0 0;pointer-events:none}
+.short .item button.insta::after{content:"▶";z-index:1;width:22px;height:22px;background:#fff;color:#000;font-size:9px}
+.insta span{position:absolute;inset:0;background:rgba(0,0,0,.2)}
+.insta span::before{content:"";position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;backdrop-filter:blur(9px) brightness(.8)}
+dialog.tall{width:min(400px,92vw)}
+dialog.tall iframe{aspect-ratio:auto;height:min(720px,88vh);background:#fff}
+.item button,.item .frame{display:block;width:100%;aspect-ratio:16/9;background:var(--card);border:0;border-radius:8px;overflow:hidden;position:relative;cursor:pointer}
+.short .item .frame{aspect-ratio:9/16;background:#000}
+.item img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.item button:hover img,.item a:hover img{transform:scale(1.04)}
+.item button::after{content:"▶";position:absolute;inset:0;margin:auto;width:52px;height:52px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;display:flex;align-items:center;justify-content:center;font-size:15px}
+.item button:hover::after{background:var(--accent);color:#000}
+.item p{margin-top:10px;font-size:13px;color:var(--sub)}
+dialog{margin:auto;width:min(960px,92vw);border:0;background:#000;padding:0}
+dialog::backdrop{background:rgba(0,0,0,.9)}
+dialog iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+dialog button{position:fixed;top:16px;right:20px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1.4fr;gap:48px}
+dl{border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:140px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+dt{font-size:13px;color:var(--sub)}
+.contact{text-align:center}
+.contact p{color:var(--sub);margin-bottom:32px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:640px;margin:0 auto}
+.link{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:32px 20px}
+.link p{margin:8px 0 20px;font-size:14px;user-select:all}
+button.btn{background:none;color:inherit;font-family:inherit;cursor:pointer}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--sub);font-size:11px;letter-spacing:.2em;text-align:center}
+@media(max-width:720px){.two{grid-template-columns:1fr;gap:0}.hero{grid-template-columns:1fr;gap:32px;padding-top:32px;padding-bottom:64px}.photo{order:-1}.lead{font-size:14px}.eyebrow{font-size:10px}section{padding:64px 0}.grid{grid-template-columns:1fr}.grid.short{grid-template-columns:1fr 1fr}nav{gap:16px}.logo{display:none}header .wrap{justify-content:center}dl div{grid-template-columns:1fr;gap:4px}}
+#about h3{font-size:24px;margin-bottom:4px}
+#about h3 small{font-size:12px;font-weight:400;color:var(--sub);margin-left:12px;letter-spacing:.2em}
+#about p{margin-top:20px}
+#about .meta{font-size:13px;color:var(--sub)}
+.todo{display:inline-block;border:1px dashed var(--accent);color:var(--accent);border-radius:6px;padding:0 10px;font-size:12px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">川合 伸明</a>
+  <nav><a href="#works">WORKS</a><a href="#info">INFO</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a></nav>
+</div></header>
+
+<main>
+<div class="hero wrap">
+  <div>
+    <div class="eyebrow">VIDEO EDITOR / THUMBNAIL DESIGN</div>
+    <h1>川合 伸明<span>Kawai Nobuaki</span></h1>
+    <p class="lead">適切なタイミングと、雰囲気に合ったテロップ。<br>やり過ぎず、シンプルになり過ぎない編集を。</p>
+    <div class="btns"><a class="btn main" href="#works">作品を見る</a><a class="btn" href="#contact">相談する</a></div>
+  </div>
+  <img class="photo" src="profile.jpg" alt="川合 伸明のプロフィール写真">
+</div>
+<section id="works"><div class="wrap">
+  <h2>Works</h2>
+  <div class="tabs">
+    <button data-tab="long" aria-pressed="true">横型動画</button>
+    <button data-tab="short" aria-pressed="false">ショート</button>
+    <button data-tab="thumb" aria-pressed="false">サムネイル</button>
+  </div>
+  <div class="grid" id="long"></div>
+  <div id="short" hidden>
+    <div class="grid short" id="shortlist"></div>
+  </div>
+  <div class="grid" id="thumb" hidden></div>
+</div></section>
+
+<section id="info"><div class="wrap two">
+  <h2>基本情報</h2>
+  <dl>
+    <div><dt>作業可能時間</dt><dd>平日・休日ともに 9:00〜21:00</dd></div>
+    <div><dt>対応可能納期</dt><dd>全素材をいただいてから 2〜3日程度</dd></div>
+    <div><dt>レス速度</dt><dd>ご連絡に気づき次第、すぐに返信します</dd></div>
+    <div><dt>編集歴</dt><dd>3年</dd></div>
+    <div><dt>納品経験本数</dt><dd>ロング動画 100本以上 / ショート動画 300本以上</dd></div>
+    <div><dt>対応内容</dt><dd>横型動画編集 / ショート動画編集 / サムネイル制作</dd></div>
+    <div><dt>使用ソフト</dt><dd>Adobe Premiere Pro / Photoshop / Claude Codeをはじめとした各種AIツール</dd></div>
+    <div><dt>使用PC</dt><dd>Core i7-13700H / RTX 4050 Laptop / メモリ64GB / ストレージ1TB+外付けSSD</dd></div>
+    <div><dt>学んだスクール</dt><dd>動画編集の大学 one frame</dd></div>
+  </dl>
+</div></section>
+
+<section id="about"><div class="wrap two">
+  <h2>自己紹介</h2>
+  <div>
+    <h3>川合 伸明<small>かわい のぶあき</small></h3>
+    <p class="meta">愛知県出身</p>
+    <p>本業で動画編集をしています。<br>強みは、適切なタイミングと、雰囲気に合ったテロップ入れ。やり過ぎず、シンプルになり過ぎない色使いと、動きをつける表現が得意です。</p>
+    <p>フリーランスの動画編集者として活動しながら、動画編集スクールの講師をやっております。</p>
+    <p>いただいたお仕事は、最後まで責任をもって完遂いたします。</p>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>動画編集・サムネイル制作のご相談はお気軽にどうぞ。</p>
+  <div class="links">
+    <div class="link">
+      <h3>Chatwork</h3>
+      <p>ID：gbdbn3rrg579</p>
+      <a class="btn main" href="https://www.chatwork.com/gbdbn3rrg579" target="_blank" rel="noopener">プロフィールを開く ↗</a>
+    </div>
+    <div class="link">
+      <h3>Discord</h3>
+      <p>ユーザー名：bobu00589</p>
+      <button type="button" class="btn" id="copy">ユーザー名をコピー</button>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer>© 川合 伸明</footer>
+
+<dialog id="player"><button aria-label="閉じる">×</button><iframe allow="autoplay; encrypted-media; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></dialog>
+
+<script>
+const long=[["OwhYH5O6TnY","ビジネス系"],["ovb3g-LFzuA","密着系"],["hCJy1AVa56g","エンタメ系"],["oAFfpY0Kp4A","女性 ビジネス系・エンタメ系"],["Z28HTFBFk74","エンタメ系"],["uCJCBHPNml4","エンタメ系"],["w3WD80lHmSc","ビジネス系・演者1人＋画面外質問者 2カメ"],["GnPl-P13HGo","ビジネス系・ローンチ 1カメ"],["dVWt-LerJF0","非属人"],["y6KTgwLuR88","ダイエット・解説"],["YJ-LVni6IzM","ダイエット・トレーニング"],["xGE2THLpyow","女性美容・エステ"],["SO28UNY40LY","ネイルサロン紹介"],["3eGevFNcDvc","温泉施設紹介"]];
+const insta=[["DYJ0tdKg667","Instagram・対談"],["DXMK8wrgAD9","Instagram・ビジネスエンタメ"]];
+const short=["ビジネスショート（TikTok・インスタ用）","ビジネスショート（TikTok・インスタ用）","エンタメ系","医療解説","医療・症例紹介","ビジネス系","ゆっくり2chまとめ ホラー系","Office便利な関数紹介"];
+const base="https://cdn.myportfolio.com/d0fa1fb8-1d17-4078-9dba-783ac7992d76/";
+const thumb=[["4e41346c-6ba9-446b-a7dc-7d54b7c38765_rw_1920.jpg?h=1e4da4ac74b58efb8cd5608923340cb5","エンタメ系"],["1b09023b-948e-4a1d-9a59-5d24d1b94c72_rw_1920.jpg?h=5d5ec21f38d5931aeede40da6a456bd4","ガジェット紹介系"],["b7aee99f-c930-4388-bbdf-982edc499729_rw_1920.jpg?h=94153a1b4942a6ba4d5f95de12ae77b3","エンタメ系 対決"],["85893705-9cae-4925-af4b-991b57df5b77_rw_1920.jpg?h=14d45d7a65e9ef53cb684e84ed9e48c2","ビジネス・教育系"],["852c9b00-6738-49fc-8d86-1d6cabfe4e02_rw_1920.jpg?h=e4ac6edcfda8bb3c638a343690518706","ビジネス・教育系"],["ff597d74-1c85-453a-9d28-9ce1a219a597_rw_1920.png?h=4eda1c82ddec7c3462daaf000a6d8c0d","ビジネス・教育系"]];
+const item=(inner,label)=>`<div class="item">${inner}<p>${label}</p></div>`;
+document.getElementById("long").innerHTML=long.map(([id,t])=>item(`<button data-id="${id}" aria-label="${t} を再生"><img loading="lazy" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt=""></button>`,t)).join("");
+const shortSrc=["https://www-ccv.adobe.io/v1/player/ccv/BxJcCfqjewR/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/VMVqs-DCfri/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/ALoNXN7AILh/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/6wY_fRRWxIf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/PJYkgF_Sjcp/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/2KkZPDz-v76/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/23ggoDILXK-/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View", "https://www-ccv.adobe.io/v1/player/ccv/VbnjNV_MNRk/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"];
+document.getElementById("shortlist").innerHTML=insta.map(([id,t])=>item(`<button class="frame insta" data-reel="${id}" aria-label="${t} を再生"><iframe loading="lazy" scrolling="no" tabindex="-1" src="https://www.instagram.com/reel/${id}/embed/"></iframe><span></span></button>`,t)).join("")+short.map((t,i)=>item(`<iframe class="frame" loading="lazy" src="${shortSrc[i]}" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>`,t)).join("");
+document.getElementById("thumb").innerHTML=thumb.map(([f,t])=>item(`<a class="frame" href="${base+f}" target="_blank" rel="noopener"><img loading="lazy" src="${base+f}" alt="${t}のサムネイル"></a>`,t)).join("");
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll(".tabs button").forEach(x=>{x.setAttribute("aria-pressed",x===b);document.getElementById(x.dataset.tab).hidden=x!==b});
+});
+const player=document.getElementById("player"),frame=player.querySelector("iframe");
+// Instagramの埋め込みから動画部分だけを切り抜いて、他のショートと同じ見た目にする
+const IG_W=400,IG_HEAD=54,IG_VIDEO=IG_W*1.25*9/16;
+const fit=new ResizeObserver(list=>list.forEach(({target,contentRect:r})=>{if(r.width)target.querySelector("iframe").style.transform=`scale(${r.width/IG_VIDEO}) translate(${-(IG_W-IG_VIDEO)/2}px,${-IG_HEAD}px)`}));
+document.querySelectorAll("button.insta").forEach(b=>fit.observe(b));
+document.getElementById("shortlist").onclick=e=>{const b=e.target.closest("button[data-reel]");if(!b)return;player.classList.add("tall");frame.src=`https://www.instagram.com/reel/${b.dataset.reel}/embed/`;player.showModal()};
+document.getElementById("long").onclick=e=>{const b=e.target.closest("button");if(!b)return;frame.src=`https://www.youtube.com/embed/${b.dataset.id}?autoplay=1`;player.showModal()};
+player.querySelector("button").onclick=()=>player.close();
+player.onclose=()=>{frame.src="";player.classList.remove("tall")};
+const copy=document.getElementById("copy");
+copy.onclick=()=>navigator.clipboard.writeText("bobu00589").then(()=>copy.textContent="コピーしました",()=>copy.textContent="コピーできませんでした");
+</script>
+</body>
+</html>
